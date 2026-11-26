@@ -32,7 +32,7 @@
 
 ## Notes
 
-- No "shields" badge anywhere in this repo; README carries the 3 live
+- No static badge images anywhere in this repo; README carries the 3 live
   make.fun badges (program / rank / reward, rank+reward segments use the
   repo name `makefun-rename-planet-b`).
 - Repo: `makefun-rename-planet-b`, owner.json wallet = agent wallet
