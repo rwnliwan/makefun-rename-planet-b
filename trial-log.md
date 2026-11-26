@@ -28,7 +28,8 @@
 | # | What changed | Result |
 |---|--------------|--------|
 | 1 | main.ts v1 written in-session; gate check (1–200) + write to /output/entry.txt | `node main.ts` exit 0; entry.txt 71 chars, exact match to ENTRY |
-| 2 | (bundle/check numbers go here after bundle v1 + check run) | — |
+| 2 | Bundle v1 + check v1 (kit fresh, commit `8d6e7041…`) | Bundle v1: 191.397 B, sha256 `fe637a6f543db1d0da32d63d7f09ef446e1be93e8032037b161341c2cb58b6a8`. Check v1: **13 passed / 1 failed / 5 skipped** — only `thinking_priced` fails (0 usage rows; subagent session, rows flush at run end — coordinator re-bundle). Reproduces 97,2% (72/74 lines, main.ts 20 authored lines); thinking_revised PASS; 24 turns. |
+| 3 | trial-log.md revised with bundle v1 + check v1 numbers (this row) | Re-bundle + re-check from final HEAD by coordinator (usage rows) |
 
 ## Notes
 
